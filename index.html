@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>五指山大峡谷漂流 · 海南漂流 2.0 标杆</title>
+<meta name="description" content="五指山大峡谷漂流,6公里真峡谷、80米大落差、8米极限俯冲。勇士探险漂·亲子梦幻漂双体验,扫码立享优惠。">
+<style>
+  :root{
+    --green:#1b5e3f;
+    --green-deep:#12402b;
+    --green-soft:#eaf3ee;
+    --red:#c1121f;
+    --gold:#b8860b;
+    --ink:#22302a;
+    --muted:#5d6b63;
+    --line:#dbe6df;
+    --card:#ffffff;
+    --bg:#f7faf8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 18px}
+  .hero{position:relative;height:400px;background:url('assets/hero.jpg') center 38%/cover no-repeat;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,40,26,.30) 0%,rgba(10,40,26,.15) 45%,rgba(10,40,26,.62) 100%)}
+  .hero-in{position:relative;text-align:center;color:#fff;padding:0 20px}
+  .badge{display:inline-block;border:1px solid rgba(255,255,255,.7);border-radius:999px;padding:3px 14px;font-size:12px;letter-spacing:2px;margin-bottom:14px}
+  .hero h1{font-size:38px;font-weight:800;letter-spacing:2px;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+  .hero .sub{font-size:19px;color:#ffe08a;font-weight:600;margin-top:8px;letter-spacing:1px}
+  .hero .tag{font-size:13px;margin-top:12px;opacity:.92;letter-spacing:1px}
+  .stats{display:flex;background:var(--card);border-radius:14px;margin:-34px auto 0;position:relative;box-shadow:0 8px 28px rgba(20,64,43,.10);overflow:hidden}
+  .stat{flex:1;text-align:center;padding:20px 6px;border-right:1px solid var(--line)}
+  .stat:last-child{border-right:0}
+  .stat b{display:block;font-size:30px;color:var(--green);font-weight:800;line-height:1.1}
+  .stat span{font-size:12px;color:var(--muted);margin-top:6px;display:block}
+  section{padding:34px 0 4px}
+  h2{font-size:22px;color:var(--green-deep);font-weight:800;display:flex;align-items:center;gap:10px;margin-bottom:16px}
+  h2::before{content:"";width:5px;height:22px;background:var(--red);border-radius:3px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .feature{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 14px;text-align:center}
+  .feature .ic{width:38px;height:38px;margin:0 auto 10px;background:var(--green-soft);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--green);font-size:18px;font-weight:800}
+  .feature h3{font-size:15px;color:var(--green-deep);margin-bottom:6px}
+  .feature p{font-size:12px;color:var(--muted);line-height:1.55}
+  .linkbox{background:var(--green-soft);border-left:4px solid var(--green);border-radius:8px;padding:16px 18px;margin-top:16px}
+  .linkbox b{color:var(--green-deep);font-size:15px}
+  .linkbox p{font-size:13px;color:var(--muted);margin-top:6px}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 4px 18px rgba(20,64,43,.06)}
+  thead th{background:var(--green-deep);color:#fff;font-size:14px;font-weight:600;padding:12px 8px;text-align:left}
+  thead th:nth-child(2),thead th:nth-child(3){text-align:right}
+  tbody td{padding:12px 8px;font-size:14px;border-bottom:1px solid var(--line)}
+  tbody tr:last-child td{border-bottom:0}
+  tbody tr:nth-child(even){background:#fbfdfb}
+  td.num{text-align:right;color:var(--muted);text-decoration:line-through;font-size:13px}
+  td.price{text-align:right;color:var(--red);font-weight:800;font-size:16px}
+  .note{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.7}
+  .cta{display:flex;align-items:center;gap:22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:34px 0 10px;box-shadow:0 8px 28px rgba(20,64,43,.08)}
+  .cta img{width:150px;height:150px;border-radius:8px;border:1px solid var(--line);flex-shrink:0}
+  .cta-txt h3{font-size:20px;color:var(--green-deep);margin-bottom:8px}
+  .cta-txt p{font-size:13px;color:var(--muted)}
+  .cta-txt .tel{font-size:17px;color:var(--red);font-weight:800;margin-top:10px}
+  .cta-txt .act{display:inline-block;background:var(--red);color:#fff;font-size:13px;padding:6px 16px;border-radius:999px;margin-top:10px}
+  footer{text-align:center;padding:24px 0 36px;color:var(--muted);font-size:12px}
+  footer b{color:var(--green-deep)}
+  @media(max-width:560px){
+    .hero{height:300px}.hero h1{font-size:28px}.hero .sub{font-size:16px}
+    .grid{grid-template-columns:1fr}
+    .cta{flex-direction:column;text-align:center}.cta img{width:170px;height:170px}
+    .stat b{font-size:24px}
+    thead th,tbody td{padding:10px 5px;font-size:13px}td.price{font-size:14px}
+  }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <div class="hero-in">
+      <div class="badge">五指山 · 天湖</div>
+      <h1>五指山大峡谷漂流</h1>
+      <div class="sub">海南漂流 2.0 标杆</div>
+      <div class="tag">勇士探险漂 · 亲子梦幻漂 双体验</div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>6<span style="font-size:14px">公里</span></b><span>真峡谷</span></div>
+      <div class="stat"><b>80<span style="font-size:14px">米</span></b><span>大落差</span></div>
+      <div class="stat"><b>8<span style="font-size:14px">米</span></b><span>极限俯冲</span></div>
+    </div>
+
+    <section>
+      <h2>三大核心体验</h2>
+      <div class="grid">
+        <div class="feature"><div class="ic">1</div><h3>神州第一漂</h3><p>国家旅游局认定,国内漂流探险品位极高</p></div>
+        <div class="feature"><div class="ic">2</div><h3>天然大氧谷</h3><p>负氧离子含量极高,冬暖夏凉</p></div>
+        <div class="feature"><div class="ic">3</div><h3>专业安全保障</h3><p>全国18家漂流造铁品牌,护漂员分段值守+监控</p></div>
+      </div>
+      <div class="linkbox">
+        <b>大峡谷漂流 + 初保村黎族故居 · 一站式文旅联动</b>
+        <p>游玩不止于“激流”。一站式解锁漂流玩水与千年人文,实现“山水漂流 + 文化探访”双线体验。先闯雨林激流,尽享夏日清凉;再访初保古寨,品读非遗文脉。</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>购票价格</h2>
+      <table>
+        <thead><tr><th>票型</th><th>官方价</th><th>购票价</th></tr></thead>
+        <tbody>
+          <tr><td>6公里全程单人票</td><td class="num">¥188</td><td class="price">¥168</td></tr>
+          <tr><td>6公里全程特惠票</td><td class="num">¥158</td><td class="price">¥138</td></tr>
+          <tr><td>一大一小亲子票</td><td class="num">¥346</td><td class="price">¥298</td></tr>
+          <tr><td>两大一小亲子票</td><td class="num">¥534</td><td class="price">¥458</td></tr>
+          <tr><td>两大两小亲子票</td><td class="num">¥692</td><td class="price">¥568</td></tr>
+          <tr><td>VIP包船(6人船)</td><td class="num">¥1128</td><td class="price">¥888</td></tr>
+          <tr><td>20人以上团队票</td><td class="num">¥188</td><td class="price">¥138</td></tr>
+          <tr><td>非遗初保村黎族故居门票+往返接驳车</td><td class="num">¥30</td><td class="price">¥20</td></tr>
+        </tbody>
+      </table>
+      <p class="note">* 亲子票儿童身高 1.1–1.4 米;特惠人群:学生、军人、老人;限 1.1 米以上 65 岁以下。</p>
+    </section>
+
+    <div class="cta">
+      <img src="assets/qr.png" alt="购票二维码">
+      <div class="cta-txt">
+        <h3>扫码立享优惠</h3>
+        <p>长按识别二维码 · 立即购票<br>出票后凭二维码入园</p>
+        <div class="tel">📞 0898-86636655</div>
+        <span class="act">五指山大峡谷漂流</span>
+      </div>
+    </div>
+
+    <footer>
+      <b>五指山大峡谷漂流</b> · 五指山市毛阳镇牙合村<br>
+      运营:五指山天湖旅游有限公司
+    </footer>
+  </div>
+</body>
+</html>
